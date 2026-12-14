@@ -1,0 +1,142 @@
+{
+  "rule": "plateau_all",
+  "decoder_type": "peak",
+  "weights": {
+    "resnet": 0.5,
+    "cnn": 0.0,
+    "long": 0.5
+  },
+  "decoder": {
+    "min_s": 0.5,
+    "max_s": 8.0,
+    "merge_gap": 0.5,
+    "high": 0.7,
+    "low": 0.1
+  },
+  "use_rate_match": true,
+  "nested_cv_f1": 0.840823970037453,
+  "replace_v7": false,
+  "replace_threshold": 0.847,
+  "oof_in_sample": {
+    "f1_mean": 0.8796296296296298,
+    "f1@0.1": 0.9277777777777778,
+    "f1@0.3": 0.9055555555555556,
+    "f1@0.5": 0.8055555555555557,
+    "tp": 163,
+    "fp": 11,
+    "fn": 23,
+    "start_err": 0.14000000000001478,
+    "fa_hour": 1.80393257300916
+  },
+  "oof_scored_events": 186,
+  "nested_cv": [
+    {
+      "rule": "argmax",
+      "nested_f1": 0.8268876611418049,
+      "tp": 154.0,
+      "fp": 22.0,
+      "fn": 32.0,
+      "f1@0.1": 0.8729281767955801,
+      "f1@0.3": 0.850828729281768,
+      "f1@0.5": 0.7569060773480663
+    },
+    {
+      "rule": "plateau_thr",
+      "nested_f1": 0.8246097337006427,
+      "tp": 154.0,
+      "fp": 23.0,
+      "fn": 32.0,
+      "f1@0.1": 0.8705234159779615,
+      "f1@0.3": 0.8484848484848485,
+      "f1@0.5": 0.7548209366391184
+    },
+    {
+      "rule": "plateau_all",
+      "nested_f1": 0.840823970037453,
+      "tp": 154.0,
+      "fp": 16.0,
+      "fn": 32.0,
+      "f1@0.1": 0.8876404494382022,
+      "f1@0.3": 0.8651685393258427,
+      "f1@0.5": 0.7696629213483146
+    }
+  ],
+  "nested_cv_models": [
+    {
+      "model": "ResNet V4",
+      "rule": "plateau_all",
+      "nested_f1": 0.793040293040293,
+      "tp": 151.0,
+      "fp": 27.0,
+      "fn": 35.0
+    },
+    {
+      "model": "CNN-TCN V6",
+      "rule": "plateau_all",
+      "nested_f1": 0.8091324200913242,
+      "tp": 156.0,
+      "fp": 23.0,
+      "fn": 30.0
+    },
+    {
+      "model": "CNN-TCN V9",
+      "rule": "plateau_all",
+      "nested_f1": 0.8127853881278538,
+      "tp": 156.0,
+      "fp": 23.0,
+      "fn": 30.0
+    },
+    {
+      "model": "gh\u00e9p V4+V6 (kh\u00f4ng V9)",
+      "rule": "plateau_all",
+      "nested_f1": 0.8139963167587476,
+      "tp": 151.0,
+      "fp": 25.0,
+      "fn": 35.0
+    },
+    {
+      "model": "gh\u00e9p 3 m\u00f4 h\u00ecnh",
+      "rule": "plateau_all",
+      "nested_f1": 0.840823970037453,
+      "tp": 154.0,
+      "fp": 16.0,
+      "fn": 32.0
+    }
+  ],
+  "rate_match_check": [
+    {
+      "seed": 2027,
+      "decoder_1seed": {
+        "min_s": 0.5,
+        "max_s": 8.0,
+        "merge_gap": 0.5,
+        "high": 0.6,
+        "low": 0.1
+      },
+      "target_rate": 52.15005074699208,
+      "matched_high": 0.66,
+      "f1_as_is": 0.8702702702702703,
+      "f1_matched": 0.880952380952381
+    },
+    {
+      "seed": 2028,
+      "decoder_1seed": {
+        "min_s": 0.5,
+        "max_s": 8.0,
+        "merge_gap": 0.5,
+        "high": 0.75,
+        "low": 0.1
+      },
+      "target_rate": 50.18212430370936,
+      "matched_high": 0.72,
+      "f1_as_is": 0.8606403013182674,
+      "f1_matched": 0.8733705772811918
+    }
+  ],
+  "selection": "quy t\u1eafc ch\u1ecdn b\u1eb1ng CV l\u1ed3ng nhau tr\u00ean 6 fold OOF; c\u1ea5u h\u00ecnh ch\u1ecdn tr\u00ean c\u1ea3 6 fold; kh\u00f4ng d\u00f9ng val",
+  "runs": {
+    "resnet": "/content/drive/MyDrive/abc2027_uwb_train_v1/abc2027_uwb_train_v1/outputs/resnet_lstm_v4_cv6",
+    "cnn": "/content/drive/MyDrive/abc2027_uwb_train_v1/abc2027_uwb_train_v1/outputs/cnn_tcn_v6_cv6",
+    "long": "/content/drive/MyDrive/abc2027_uwb_train_v1/abc2027_uwb_train_v1/outputs/cnn_tcn_v9_cv6"
+  }
+}

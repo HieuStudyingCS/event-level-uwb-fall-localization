@@ -1,0 +1,118 @@
+{
+  "version": "resnet_lstm_v4",
+  "cfg": {
+    "seed": 2027,
+    "batch_size": 32,
+    "max_epochs": 30,
+    "patience": 30,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "window_frames": 80,
+    "target_hz": 10,
+    "train_hop_frames": 20,
+    "infer_hop_frames": 2,
+    "windows_per_event": 3,
+    "negative_ratio": 3,
+    "event_sampler": true,
+    "jitter_frames": 10,
+    "gain_augment": false,
+    "gain_probability": 0.5,
+    "gain_low": 0.9,
+    "gain_high": 1.1,
+    "feature_noise_std": 0.0,
+    "train_eval_max_windows": 2048,
+    "ema_tau_s": 3.0,
+    "smoke": false,
+    "min_epochs": 30,
+    "model_size": "standard",
+    "temporal_kernel": 5,
+    "steps_per_epoch": 110
+  },
+  "folds": [
+    {
+      "name": "f1_a4",
+      "groups": [
+        "adl:4",
+        "fall:1",
+        "other:1"
+      ]
+    },
+    {
+      "name": "f2_a5",
+      "groups": [
+        "adl:5",
+        "fall:2",
+        "other:2"
+      ]
+    },
+    {
+      "name": "f3_a6",
+      "groups": [
+        "adl:6",
+        "fall:3",
+        "other:3"
+      ]
+    },
+    {
+      "name": "f5_a9",
+      "groups": [
+        "adl:9",
+        "fall:5",
+        "other:5"
+      ]
+    },
+    {
+      "name": "f6_a10",
+      "groups": [
+        "adl:10",
+        "fall:6",
+        "other:6"
+      ]
+    },
+    {
+      "name": "f7_a12",
+      "groups": [
+        "adl:12",
+        "fall:7",
+        "other:7"
+      ]
+    }
+  ],
+  "seeds": [
+    2027,
+    2028
+  ],
+  "avg_radius": 1,
+  "fixed_decoder": {
+    "high": 0.6,
+    "low": 0.2,
+    "min_s": 0.5,
+    "max_s": 8.0,
+    "merge_gap": 0.5
+  },
+  "decoder_grid": {
+    "high": [
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "low": [
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "min_s": [
+      0.3,
+      0.5,
+      0.8
+    ],
+    "merge_gap": [
+      0.2,
+      0.5,
+      1.0
+    ]
+  }
+}

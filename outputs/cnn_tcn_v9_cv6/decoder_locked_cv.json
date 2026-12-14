@@ -1,0 +1,47 @@
+{
+  "decoder": {
+    "high": 0.9,
+    "low": 0.3,
+    "min_s": 0.5,
+    "max_s": 8.0,
+    "merge_gap": 0.5
+  },
+  "selection": "plateau mean event F1 tr\u00ean d\u1ef1 \u0111o\u00e1n ngo\u00e0i fold g\u1ed9p, tr\u01b0\u1edbc khi ch\u1ea1m val/test",
+  "oof_fixed_decoder": {
+    "f1_mean": 0.831191088260497,
+    "f1@0.1": 0.8791773778920309,
+    "f1@0.3": 0.8637532133676091,
+    "f1@0.5": 0.7506426735218509,
+    "tp": 168,
+    "fp": 35,
+    "fn": 18,
+    "start_err": 0.1600244140624909,
+    "fa_hour": 5.7397854595746
+  },
+  "oof_chosen_decoder": {
+    "f1_mean": 0.8507042253521128,
+    "f1@0.1": 0.895774647887324,
+    "f1@0.3": 0.8845070422535211,
+    "f1@0.5": 0.7718309859154929,
+    "tp": 157,
+    "fp": 12,
+    "fn": 29,
+    "start_err": 0.14004882812491815,
+    "fa_hour": 1.96792644328272
+  },
+  "oof_scored_events": 186,
+  "members": [
+    "f1_a4/seed_2027/member.pt",
+    "f1_a4/seed_2028/member.pt",
+    "f2_a5/seed_2027/member.pt",
+    "f2_a5/seed_2028/member.pt",
+    "f3_a6/seed_2027/member.pt",
+    "f3_a6/seed_2028/member.pt",
+    "f5_a9/seed_2027/member.pt",
+    "f5_a9/seed_2028/member.pt",
+    "f6_a10/seed_2027/member.pt",
+    "f6_a10/seed_2028/member.pt",
+    "f7_a12/seed_2027/member.pt",
+    "f7_a12/seed_2028/member.pt"
+  ]
+}

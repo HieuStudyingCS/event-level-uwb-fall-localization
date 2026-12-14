@@ -1,0 +1,6 @@
+model,rule,nested_f1,tp,fp,fn
+ResNet V4,plateau_all,0.793040293040293,151.0,27.0,35.0
+CNN-TCN V6,plateau_all,0.8091324200913242,156.0,23.0,30.0
+CNN-TCN V9,plateau_all,0.8127853881278538,156.0,23.0,30.0
+ghép V4+V6 (không V9),plateau_all,0.8139963167587476,151.0,25.0,35.0
+ghép 3 mô hình,plateau_all,0.840823970037453,154.0,16.0,32.0
